@@ -12,4 +12,20 @@ In the bookshelf app, users will be able to register books and add them to their
 * Book
 
 # The start list
+This is an initial list of ideas of what might be involved. 
+* Develop using IntelliJ
+* Build with Gradle
+* Github, doc on github wiki
+* Spring boot
+* Database? Cassandra? 
+* Implement as microservices
+* Deploy in a clod service
+* Frontend framework? React?
+* Reactive
+* Oauth2, JWT
+* Diagrams using draw.io
+* GraphQL (but I will probably go for basic REST services)
+* Distributed logging
+* API Gateway. Netflix Zoo?
+* Aggregating service using Apache Camel for inter-service communication.
 
