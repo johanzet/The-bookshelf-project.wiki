@@ -2,7 +2,7 @@ As I have been working mainly with architecture and requirements, I have not don
 
 The idea of the bookshelf project is to create a functionally simple web app which I will use to acquaint myself with various frameworks/techniques/platforms. Which these are I guess will change over time. I hope I will be able to keep the documentation updated.
 
-# The application
+# The bookshelf application
 In the bookshelf app, users will be able to register books and add them to their virtual bookshelf. Books can be marked as read, and users can write reviews.
 
 ## Entities
