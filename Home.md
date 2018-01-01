@@ -9,10 +9,10 @@ In the bookshelf app, users will be able to register books and add them to their
 The information model is not for a real-world application. It only needs to be sufficient for creating a couple of services whose data might be combined in a couple of ways. 
 
 ### Logical information model
-
+![](https://github.com/johanzet/The-bookshelf-project/blob/master/documentation/images/Bookshelf%20logical%20data%20model.png)
 ### Physical data model (relational)
 I don't know if it will be implemented this way, but an implementation in a relational database should look something like this.
-
+![](https://github.com/johanzet/The-bookshelf-project/blob/master/documentation/images/Bookshelf%20physical%20relational%20data%20model.png)
 # The start list
 This is an initial list of ideas of what might be involved. 
 * Develop using IntelliJ
