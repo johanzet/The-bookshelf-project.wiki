@@ -5,11 +5,13 @@ The idea of the bookshelf project is to create a functionally simple web app whi
 # The bookshelf application
 In the bookshelf app, users will be able to register books and add them to their virtual bookshelf. Books can be marked as read, and users can write reviews.
 
-## Entities
-* User
-* Writer
-* Publisher
-* Book
+## Information model
+The information model is not for a real-world application. It only needs to be sufficient for creating a couple of services whose data might be combined in a couple of ways. 
+
+### Logical information model
+
+### Physical data model (relational)
+I don't know if it will be implemented this way, but an implementation in a relational database should look something like this.
 
 # The start list
 This is an initial list of ideas of what might be involved. 
