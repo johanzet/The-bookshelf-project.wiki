@@ -16,7 +16,7 @@ I don't know if it will be implemented this way, but an implementation in a rela
 ## Web application
 The web application will provide a reactive user interface. The following basic functionality will be implemented:
 * [UC01: Create user](https://github.com/johanzet/The-bookshelf-project/wiki/UC01:-Create-user)
-* [UC02: Login user](../wiki/UC02:-Login-user)
+* [UC02: Login user](/UC02:-Login-user)
 * UC03: Edit user 
 * UC04: Logout user
 * UC05: Add publisher
