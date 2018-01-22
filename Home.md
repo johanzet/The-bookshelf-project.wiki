@@ -15,7 +15,7 @@ I don't know if it will be implemented this way, but an implementation in a rela
 ![](https://github.com/johanzet/The-bookshelf-project/blob/master/documentation/images/Bookshelf%20physical%20relational%20data%20model.png)
 ## Web application
 The web application will provide a reactive user interface. The following basic functionality will be implemented:
-* [UC01](UC01:-Create-user)
+* [UC01: Create user](UC01:-Create-user)
 * UC02: Login user
 * UC03: Edit user 
 * UC04: Logout user
