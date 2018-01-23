@@ -1,0 +1,1 @@
+Use case description for UC04, logout user
