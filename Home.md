@@ -19,9 +19,9 @@ The web application will provide a reactive user interface. The following basic 
 * [UC02: Login user](../wiki/UC02:-Login-user)
 * [UC03: Edit user](../wiki/UC03:-Edit-user)
 * [UC04: Logout user](../wiki/UC04:-Logout-user)
-* [UC05: Add publisher](../wiki/UC04:-Add-publisher)
-* [UC06: Add issue](../wiki/UC05:-Add-issue)
-* [UC07: Add title](../wiki/UC06:-Add-title)
+* [UC05: Add publisher](../wiki/UC05:-Add-publisher)
+* [UC06: Add issue](../wiki/UC06:-Add-issue)
+* [UC07: Add title](../wiki/UC07:-Add-title)
 * [UC08: Add writer](../wiki/UC08:-Add-writer)
 * [UC09: Add issue to bookshelf](../wiki/UC09:-Add-issue-to-bookshelf)
 
