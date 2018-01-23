@@ -17,13 +17,13 @@ I don't know if it will be implemented this way, but an implementation in a rela
 The web application will provide a reactive user interface. The following basic functionality will be implemented:
 * [UC01: Create user](https://github.com/johanzet/The-bookshelf-project/wiki/UC01:-Create-user)
 * [UC02: Login user](../wiki/UC02:-Login-user)
-* UC03: Edit user 
-* UC04: Logout user
-* UC05: Add publisher
-* UC06: Add issue
-* UC07: Add title
-* UC08: Add writer
-* UC09: Add issue to bookshelf
+* [UC03: Edit user](../wiki/UC03:-Edit-user)
+* [UC04: Logout user](../wiki/UC04:-Logout-user)
+* [UC05: Add publisher](../wiki/UC04:-Add-publisher)
+* [UC06: Add issue](../wiki/UC05:-Add-issue)
+* [UC07: Add title](../wiki/UC06:-Add-title)
+* [UC08: Add writer](../wiki/UC08:-Add-writer)
+* [UC09: Add issue to bookshelf](../wiki/UC09:-Add-issue-to-bookshelf)
 
 # The start list
 This is an initial list of ideas of what might be involved. 
