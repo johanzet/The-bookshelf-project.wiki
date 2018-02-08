@@ -43,3 +43,13 @@ This is an initial list of ideas of what might be involved.
 * API Gateway. Netflix Zoo?
 * Aggregating service using Apache Camel for inter-service communication.
 
+# Service design
+The system will be built using a microservice architecture. The design will take into consideration the following aspects:
+-From a functional wiew, what services are needed?
+-From a data view, how should the services be implemented? The data structure may affect what services are implemented.
+-From a consumer view (web app), what services are needed? 
+
+## Functional wiew
+* createUser
+* updateUser
+* authenticate
