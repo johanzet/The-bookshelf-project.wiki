@@ -10,4 +10,4 @@ User chooses to add writer
 1. System generates writer id.
 
 # End
-Writer is added, and user can add titles for the writer.
+User goes back to add title, and when the title is saved the writer is also saved. This is because we don't want writers without a title. This is just to make implementation i bit more difficult :-)
