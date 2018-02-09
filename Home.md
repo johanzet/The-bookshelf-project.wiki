@@ -2,6 +2,8 @@ As I have been working mainly with architecture and requirements, I have not don
 
 The idea of the bookshelf project is to create a functionally simple web app which I will use to acquaint myself with various frameworks/techniques/platforms. Which these are I guess will change over time. I hope I will be able to keep the documentation updated.
 
+The system at the same time needs to be complex enough to expose the complexity of microservice design, with multiple options regarding service implementation and a need for inter-service communication and service orchestration.
+
 # The bookshelf application
 In the bookshelf app, users will be able to register books and add them to their virtual bookshelf. Books can be marked as read, and users can write reviews.
 
@@ -48,6 +50,15 @@ The system will be built using a microservice architecture. The design will take
 -From a functional wiew, what services are needed?
 -From a data view, how should the services be implemented? The data structure may affect what services are implemented.
 -From a consumer view (web app), what services are needed? 
+
+## The starting point
+An obvious starting point is with a (micro)service for each object/table:
+* CustomerService
+* BookshelfService
+* PublisherService
+* WriterService
+* TitleService
+* IssueService
 
 ## Functional wiew
 * createUser
