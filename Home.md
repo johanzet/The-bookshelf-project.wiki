@@ -64,3 +64,11 @@ An obvious starting point is with a (micro)service for each object/table:
 * createUser
 * updateUser
 * authenticate
+
+# Applied technologies
+Just an unsorted list of technologies currently used for the project
+* Spring Boot 2.2.1
+* WebFlux - to create a reactive system
+* Spring Boot Actuator - "Enables a number of valuable endpoints for management and monitoring"
+* Java 8
+* Projects packaged as fat JARs
