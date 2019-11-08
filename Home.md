@@ -53,7 +53,7 @@ The system will be built using a microservice architecture. The design will take
 
 ## The starting point
 An obvious starting point is with a (micro)service for each object/table:
-* CustomerService
+* UserService
 * BookshelfService
 * PublisherService
 * WriterService
