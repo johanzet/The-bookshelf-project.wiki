@@ -60,7 +60,7 @@ An obvious starting point is with a (micro)service for each object/table:
 * TitleService
 * IssueService
 
-## Functional wiew
+## Functional view
 * createUser
 * updateUser
 * authenticate
